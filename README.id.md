@@ -2,7 +2,7 @@
 
 **Narasi text-to-speech lokal untuk [Remotion](https://www.remotion.dev), ditenagai [VoxCPM2](https://github.com/openbmb/voxcpm) yang jalan di komputer kamu sendiri.**
 
-Tulis baris narasi per adegan, generate suara secara lokal — gratis, tanpa API key, tanpa biaya per karakter — lalu dapat manifest yang akurat per frame, jadi narasi, subtitle, dan timing adegan di komposisi Remotion kamu selalu sinkron.
+Tulis baris narasi per adegan, generate suara secara lokal gratis, tanpa API key, tanpa biaya per karakter lalu dapat manifest yang akurat per frame, jadi narasi, subtitle, dan timing adegan di komposisi Remotion kamu selalu sinkron.
 
 Dibuat untuk kreator video Indonesia/SEA: pelafalan bahasa Indonesia VoxCPM2 terdengar natural, dan preset suaranya mencakup narator dewasa, remaja, dan anak.
 
