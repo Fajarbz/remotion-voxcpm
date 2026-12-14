@@ -150,6 +150,7 @@ remotion-voxcpm generate <config.json> [--out dir] [--fps n] [--mock] [--force]
                                        [--base-model path] [--acoustic-model path]
 remotion-voxcpm doctor     # check binary, models, ffmpeg
 remotion-voxcpm presets    # list voice presets
+remotion-voxcpm --version  # print the installed version
 ```
 
 ## Library API
