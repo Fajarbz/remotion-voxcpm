@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Local VoxCPM2 runtime + model weights are never committed.
+models/
+*.gguf
+voxcpm2-cli
+
+# Generated narration output (regenerate with the CLI).
+.cache/
