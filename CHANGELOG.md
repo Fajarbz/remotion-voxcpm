@@ -4,6 +4,16 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Real-audio storybook demo in `examples/storybook/demo/`: three Indonesian
+  narration lines generated locally with VoxCPM2 (`dewasa` preset) through
+  the CLI — per-line WAV + MP3, a concatenated `narration.mp3`, and the
+  measured `manifest.json` (`"mock": false`). Demo sections in both READMEs.
+  The mock example is unchanged.
+
 ## [0.1.0] - 2026-12-14
 
 ### Added

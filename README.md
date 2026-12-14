@@ -12,6 +12,17 @@ Built for Indonesian and SEA video creators: VoxCPM2's Indonesian delivery is ge
 
 > 🇮🇩 Dokumentasi ringkas bahasa Indonesia: [README.id.md](README.id.md)
 
+## Demo — hear it
+
+Real narration generated locally with this tool (Indonesian, `dewasa`
+preset, loudness-normalized): **[▶ narration.mp3](examples/storybook/demo/narration.mp3)**
+(18.24 s, three storybook lines with 400 ms gaps). Per-line MP3/WAV files,
+the measured frame-accurate [manifest](examples/storybook/demo/manifest.json),
+and the exact command are in
+[`examples/storybook/demo`](examples/storybook/demo). Generation ran on a
+CPU-only VM and took 6 minutes 15 seconds for the three lines — cached
+after that, so visual iteration is free.
+
 ## Why
 
 Cloud TTS is great until the bill arrives, the API is down, or your language sounds like a robot reading a phone book. VoxCPM2 runs locally (GGUF-quantized, CPU-friendly) and designs voices from a text description — no reference recording needed.

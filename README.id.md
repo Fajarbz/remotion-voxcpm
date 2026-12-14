@@ -8,6 +8,17 @@ Dibuat untuk kreator video Indonesia/SEA: pelafalan bahasa Indonesia VoxCPM2 ter
 
 > Full documentation in English: [README.md](README.md)
 
+## Demo — dengarkan
+
+Narasi asli hasil generate lokal dengan tool ini (bahasa Indonesia, preset
+`dewasa`): **[▶ narration.mp3](examples/storybook/demo/narration.mp3)**
+(18,24 detik, tiga baris cerita anak dengan jeda 400 ms). File MP3/WAV per
+baris, [manifest](examples/storybook/demo/manifest.json) akurat per frame,
+dan perintah persisnya ada di
+[`examples/storybook/demo`](examples/storybook/demo). Generate-nya jalan di
+VM CPU-only dan memakan 6 menit 15 detik untuk tiga baris — setelah itu
+hasilnya ter-cache.
+
 ## Coba cepat (mode mock, tanpa download model)
 
 Mode mock membuat audio hening dengan estimasi durasi, supaya kamu bisa membangun dan menguji seluruh komposisi sebelum download model ~3,4 GB.

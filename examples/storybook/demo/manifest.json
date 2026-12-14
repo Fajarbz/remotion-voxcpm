@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "fps": 30,
+  "mock": false,
+  "totalDurationMs": 18240,
+  "totalFrames": 548,
+  "lines": [
+    {
+      "id": "pembuka",
+      "text": "Jauh di atas langit, hiduplah seorang anak kecil bernama Nara, penjaga cahaya galaksi.",
+      "audioFile": "audio/pembuka.wav",
+      "durationMs": 5600,
+      "startMs": 0,
+      "endMs": 5600,
+      "startFrame": 0,
+      "endFrame": 168,
+      "visual": {
+        "scene": "langit-malam"
+      }
+    },
+    {
+      "id": "masalah",
+      "text": "Suatu malam, angin gelap datang dan memadamkan semua bintang satu per satu.",
+      "audioFile": "audio/masalah.wav",
+      "durationMs": 4800,
+      "startMs": 6000,
+      "endMs": 10800,
+      "startFrame": 180,
+      "endFrame": 324,
+      "visual": {
+        "scene": "angin-gelap"
+      }
+    },
+    {
+      "id": "penutup",
+      "text": "Dengan lentera kecilnya, Nara menyalakan kembali cahaya itu. Sekecil apa pun cahayamu, ia tetap berarti.",
+      "audioFile": "audio/penutup.wav",
+      "durationMs": 7040,
+      "startMs": 11200,
+      "endMs": 18240,
+      "startFrame": 336,
+      "endFrame": 547,
+      "visual": {
+        "scene": "lentera"
+      }
+    }
+  ]
+}
