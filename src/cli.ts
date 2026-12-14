@@ -6,12 +6,13 @@ import { generateNarration } from "./generate.js";
 import { VOICE_PRESETS } from "./presets.js";
 import type { GenerateOptions, NarrationConfig } from "./types.js";
 
-const HELP = `remotion-voxcpm — local VoxCPM2 narration for Remotion
+const HELP = `remotion-voxcpm: local VoxCPM2 narration for Remotion
 
 Usage:
   remotion-voxcpm generate <config.json> [options]
   remotion-voxcpm doctor
   remotion-voxcpm presets
+  remotion-voxcpm --version
 
 generate options:
   --out <dir>            Output directory (default: ./narration)
@@ -129,6 +130,14 @@ async function main(): Promise<void> {
     case "presets":
       cmdPresets();
       break;
+    case "--version":
+    case "-v": {
+      const pkg = JSON.parse(
+        await readFile(new URL("../package.json", import.meta.url), "utf8"),
+      ) as { version: string };
+      console.log(pkg.version);
+      break;
+    }
     case undefined:
     case "help":
     case "--help":
